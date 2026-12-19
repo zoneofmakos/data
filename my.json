@@ -15,11 +15,6 @@
         "type": "m3u"
     },
     {
-        "name": "QWERTY Geo JTV",
-        "url": "https://raw.githubusercontent.com/qwerty180506/Geo/refs/heads/main/jiotv_cf.m3u",
-        "type": "m3u"
-    },
-    {
         "name": "Pocket-TV",
         "url": "https://tamil-m3u-b58859.gitlab.io/",
         "type": "m3u",
